@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aditya Rasal | Cyber-Shinobi Noir Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="animations.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@300;400;600;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="custom-cursor"></div>
+    <div class="cursor-trail"></div>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-bracket">[</span>
+                <span class="logo-text">ADITYA RASAL</span>
+                <span class="logo-bracket">]</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#hero" class="nav-link">HOME</a></li>
+                <li><a href="#about" class="nav-link">ABOUT</a></li>
+                <li><a href="#certificates" class="nav-link">ACHIEVEMENTS</a></li>
+                <li><a href="#projects" class="nav-link">PROJECTS</a></li>
+                <li><a href="#contact" class="nav-link">CONTACT</a></li>
+            </ul>
+            <div class="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-frame-top"></div>
+        <div class="hero-frame-left"></div>
+        <div class="hero-frame-right"></div>
+        <div class="hero-frame-bottom"></div>
+
+        <div class="hero-content">
+            <h1 class="hero-title">ADITYA VINOD RASAL</h1>
+            <p class="hero-subtitle">Cyber-Shinobi Developer</p>
+            <p class="hero-description">
+                Passionate Computer Science student blending logic with creativity,<br>
+                building digital experiences while exploring the depth of technology<br>
+                and imagination. A learner who believes in consistent growth<br>
+                and meaningful creation.
+            </p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary">View My Work</button>
+                <button class="btn btn-secondary">Get In Touch</button>
+            </div>
+        </div>
+
+        <div class="hero-accent"></div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="about-grid">
+            <div class="about-left">
+                <h2 class="section-title">WHO AM I?</h2>
+                <p class="about-text">
+                    I'm a computer science enthusiast with a passion for blending art and technology.
+                    My journey revolves around creating immersive digital experiences that push the
+                    boundaries of what's possible on the web and in interactive media.
+                </p>
+                <p class="about-text">
+                    I believe in disciplined workflow, meaningful creation, and the power of
+                    focused dedication. Every project is a battlefield between emotion and logic.
+                </p>
+            </div>
+
+            <div class="about-right">
+                <div class="tech-stack">
+                    <h3 class="tech-title">TECH STACK</h3>
+                    <div class="tech-grid">
+                        <div class="tech-card"><span class="tech-icon">◇</span> HTML/CSS</div>
+                        <div class="tech-card"><span class="tech-icon">◇</span> JavaScript</div>
+                        <div class="tech-card"><span class="tech-icon">◇</span> C/C++</div>
+                        <div class="tech-card"><span class="tech-icon">◇</span> Java</div>
+                        <div class="tech-card"><span class="tech-icon">◇</span> Blender</div>
+                        <div class="tech-card"><span class="tech-icon">◇</span> Unreal Engine</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Spinal Cord Certificates Section -->
+    <section id="certificates" class="certificates">
+        <h2 class="section-title">ACHIEVEMENTS & CERTIFICATIONS</h2>
+        
+        <div class="spinal-cord-container">
+            <!-- Spinal Cord SVG -->
+            <svg class="spinal-cord" viewBox="0 0 100 400" preserveAspectRatio="xMidYMid meet">
+                <defs>
+                    <linearGradient id="spinalGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+                        <stop offset="0%" style="stop-color:#CC1414;stop-opacity:1" />
+                        <stop offset="20%" style="stop-color:#FF1493;stop-opacity:1" />
+                        <stop offset="40%" style="stop-color:#1E90FF;stop-opacity:1" />
+                        <stop offset="60%" style="stop-color:#00FFFF;stop-opacity:1" />
+                        <stop offset="80%" style="stop-color:#00FF00;stop-opacity:1" />
+                        <stop offset="100%" style="stop-color:#FFFFFF;stop-opacity:1" />
+                    </linearGradient>
+                    <filter id="glow">
+                        <feGaussianBlur stdDeviation="2" result="coloredBlur"/>
+                        <feMerge>
+                            <feMergeNode in="coloredBlur"/>
+                            <feMergeNode in="SourceGraphic"/>
+                        </feMerge>
+                    </filter>
+                </defs>
+                
+                <!-- Vertebrae -->
+                <circle cx="50" cy="30" r="8" fill="url(#spinalGradient)" filter="url(#glow)" class="vertebra"/>
+                <line x1="50" y1="38" x2="50" y2="52" stroke="url(#spinalGradient)" stroke-width="3" filter="url(#glow)"/>
+                <circle cx="50" cy="60" r="8" fill="url(#spinalGradient)" filter="url(#glow)" class="vertebra"/>
+                <line x1="50" y1="68" x2="50" y2="82" stroke="url(#spinalGradient)" stroke-width="3" filter="url(#glow)"/>
+                <circle cx="50" cy="90" r="8" fill="url(#spinalGradient)" filter="url(#glow)" class="vertebra"/>
+                <line x1="50" y1="98" x2="50" y2="112" stroke="url(#spinalGradient)" stroke-width="3" filter="url(#glow)"/>
+                <circle cx="50" cy="120" r="8" fill="url(#spinalGradient)" filter="url(#glow)" class="vertebra"/>
+                <line x1="50" y1="128" x2="50" y2="142" stroke="url(#spinalGradient)" stroke-width="3" filter="url(#glow)"/>
+                <circle cx="50" cy="150" r="8" fill="url(#spinalGradient)" filter="url(#glow)" class="vertebra"/>
+                <line x1="50" y1="158" x2="50" y2="172" stroke="url(#spinalGradient)" stroke-width="3" filter="url(#glow)"/>
+                <circle cx="50" cy="180" r="8" fill="url(#spinalGradient)" filter="url(#glow)" class="vertebra"/>
+            </svg>
+
+            <!-- Certificate Cards Staircase -->
+            <div class="certificates-stack">
+                <div class="certificate-card" style="--index: 0;">
+                    <div class="cert-number">01</div>
+                    <h3 class="cert-title">Web Development</h3>
+                    <p class="cert-issuer">Udemy</p>
+                    <p class="cert-year">2024</p>
+                    <div class="cert-accent"></div>
+                </div>
+
+                <div class="certificate-card" style="--index: 1;">
+                    <div class="cert-number">02</div>
+                    <h3 class="cert-title">3D Modeling & Animation</h3>
+                    <p class="cert-issuer">Blender Institute</p>
+                    <p class="cert-year">2024</p>
+                    <div class="cert-accent"></div>
+                </div>
+
+                <div class="certificate-card" style="--index: 2;">
+                    <div class="cert-number">03</div>
+                    <h3 class="cert-title">Game Development</h3>
+                    <p class="cert-issuer">Unreal Academy</p>
+                    <p class="cert-year">2023</p>
+                    <div class="cert-accent"></div>
+                </div>
+
+                <div class="certificate-card" style="--index: 3;">
+                    <div class="cert-number">04</div>
+                    <h3 class="cert-title">Advanced C++</h3>
+                    <p class="cert-issuer">Coursera</p>
+                    <p class="cert-year">2023</p>
+                    <div class="cert-accent"></div>
+                </div>
+
+                <div class="certificate-card" style="--index: 4;">
+                    <div class="cert-number">05</div>
+                    <h3 class="cert-title">UI/UX Design</h3>
+                    <p class="cert-issuer">Interaction Design</p>
+                    <p class="cert-year">2024</p>
+                    <div class="cert-accent"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <h2 class="section-title">LIVE PROJECTS</h2>
+        
+        <div class="projects-grid">
+            <div class="project-card">
+                <div class="project-image">
+                    <div class="placeholder-image">PROJECT 01</div>
+                </div>
+                <div class="project-content">
+                    <h3 class="project-title">Interactive Web Experience</h3>
+                    <p class="project-description">
+                        A cutting-edge web application built with HTML, CSS, and JavaScript.
+                        Features smooth animations and intuitive user interactions.
+                    </p>
+                    <div class="project-tags">
+                        <span class="tag">HTML5</span>
+                        <span class="tag">CSS3</span>
+                        <span class="tag">JavaScript</span>
+                    </div>
+                    <a href="#" class="project-link">View Code →</a>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">
+                    <div class="placeholder-image">PROJECT 02</div>
+                </div>
+                <div class="project-content">
+                    <h3 class="project-title">3D Visualization Engine</h3>
+                    <p class="project-description">
+                        A Blender-powered 3D rendering project showcasing advanced modeling
+                        and animation techniques with real-time interactions.
+                    </p>
+                    <div class="project-tags">
+                        <span class="tag">Blender</span>
+                        <span class="tag">3D</span>
+                        <span class="tag">Animation</span>
+                    </div>
+                    <a href="#" class="project-link">View Project →</a>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">
+                    <div class="placeholder-image">PROJECT 03</div>
+                </div>
+                <div class="project-content">
+                    <h3 class="project-title">Game Development Prototype</h3>
+                    <p class="project-description">
+                        An immersive game built in Unreal Engine featuring advanced mechanics,
+                        stunning visuals, and engaging gameplay loops.
+                    </p>
+                    <div class="project-tags">
+                        <span class="tag">Unreal Engine</span>
+                        <span class="tag">C++</span>
+                        <span class="tag">Game Design</span>
+                    </div>
+                    <a href="#" class="project-link">Play Demo →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hobbies Section -->
+    <section id="hobbies" class="hobbies">
+        <h2 class="section-title">CREATIVE PURSUITS</h2>
+        
+        <div class="hobbies-grid">
+            <div class="hobby-card">
+                <div class="hobby-icon">✍</div>
+                <h3>Poetry</h3>
+                <p>Writing poems in Hindi & Marathi, exploring emotions through language.</p>
+            </div>
+            <div class="hobby-card">
+                <div class="hobby-icon">🎸</div>
+                <h3>Guitar</h3>
+                <p>Playing guitar to unwind and express creativity through music.</p>
+            </div>
+            <div class="hobby-card">
+                <div class="hobby-icon">📚</div>
+                <h3>Reading</h3>
+                <p>Diving into books to explore new ideas and perspectives.</p>
+            </div>
+            <div class="hobby-card">
+                <div class="hobby-icon">🎨</div>
+                <h3>Art & Expression</h3>
+                <p>Creating visual art and exploring the depths of artistic expression.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <h2 class="section-title">GET IN TOUCH</h2>
+        
+        <div class="contact-container">
+            <div class="contact-info">
+                <h3>Let's Connect</h3>
+                <p>Whether you have a project in mind or just want to chat about tech, creativity, or life—reach out!</p>
+                
+                <div class="contact-details">
+                    <div class="detail-item">
+                        <span class="detail-label">Email:</span>
+                        <a href="mailto:adityarasal006@gmail.com" class="detail-value">adityarasal006@gmail.com</a>
+                    </div>
+                    <div class="detail-item">
+                        <span class="detail-label">GitHub:</span>
+                        <a href="https://github.com/adityarasal006-coder" target="_blank" class="detail-value">github.com/adityarasal006-coder</a>
+                    </div>
+                    <div class="detail-item">
+                        <span class="detail-label">LinkedIn:</span>
+                        <a href="https://www.linkedin.com/in/aditya-rasal-942b5535a/" target="_blank" class="detail-value">aditya-rasal-942b5535a</a>
+                    </div>
+                </div>
+            </div>
+
+            <form class="contact-form">
+                <div class="form-group">
+                    <input type="text" placeholder="Your Name" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" placeholder="Your Email" required>
+                </div>
+                <div class="form-group">
+                    <textarea placeholder="Your Message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2026 Aditya Rasal. All rights reserved.</p>
+            <p class="footer-tagline">Built with logic, magic, and espresso. ☕⚡</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+    <script src="cursor-magic.js"></script>
+</body>
+</html>
